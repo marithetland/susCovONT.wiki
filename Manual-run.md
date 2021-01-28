@@ -20,7 +20,10 @@ guppy_barcoder --require_barcodes_both_ends -i 002_basecalled -s 003_demultiplex
 3. Read filtering
 
 ```
-artic guppyplex --min-length 400 --max-length 700 --directory 003_demultiplexed/barcode03 --prefix 004_guppyplex
+conda activate artic
+artic --version
+artic guppyplex --min-length 400 --max-length 700 --directory 003_demultiplexed/barcode03 --prefix 004_guppyplex/guppyplex
+conda deactivate
 ```
 
 This will perform a quality check. If you are only using “pass” reads you can speed up the process with:
