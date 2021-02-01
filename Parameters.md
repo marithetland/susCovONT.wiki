@@ -29,3 +29,7 @@ The nextflow pipeline of artic minion comes with these parameters (https://githu
 
     // Minimum coverage depth to call aa consequences of variant.
     csqDpThreshold = 20
+
+
+* No isolates with >30 Ct will be sequenced
+* At least 90% of bases must have a confident basecall, where a confident basecall = >=20X reads.
