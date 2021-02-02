@@ -1,4 +1,4 @@
-## Installations
+#  Installations
 
 ## Artic
 ```
@@ -40,4 +40,9 @@ See: https://hub.docker.com/r/neherlab/nextclade
 ```
 docker run -it --rm -u 1001 --volume="{PWD}:/seq" neherlab/nextclade nextclade --input-fasta '/seq/sequences.fasta' --output-json '/seq/results.json'
 ```
+
+
+## RAMPART
+If you want to run RAMPART on the GridION, download Docker and then rampart:
+<Add instructions for download + running>
 
