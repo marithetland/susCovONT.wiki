@@ -1,0 +1,14 @@
+* Perform ONT sequencing on the GridION (basecall with both ends + HAC)
+* Transfer the fast5_pass and fastq_pass directories to Linux (command below)
+* (Run guppy_barcoder)
+* Run pipeline (see inputs below)
+
+Inputs for pipeline
+* Path to directory with fast5_pass (and fastq_pass)
+* Comma-separated list (CSV file) of barcode,samplename
+
+This assumes the following
+* Nextflow is placed at
+* Desired artic guppyplex and artic minion parameters and CPU have been edited in the Nextflow conf files
+* The conda environment for Nextflow is placed at: XX
+* You have installed the conda environment for artic v1.2.1 (or the latest release when you are reading this)
