@@ -18,6 +18,10 @@ sed -i.bak 's/artic=1.1.3/artic=1.2.1/g' ncov2019-artic-nf/environments/nanopore
 First time you run the nextflow the necessary conda env will be created, and then you can re-use that environment when you run nextflow instead of creating a new environment every time, by passing the parameter `--cache /path/to/conda` 
 #TODO:Specify place.
 
+Edit the file ./conf/base.config: Set nanopolish = false to nanopolish = true
+The file resources.config is set to 4 threads (cpus = 4). This can be changed.
+
+
 
 ## Pangolin
 Install pangolin as per the github instructions found here: https://github.com/cov-lineages/pangolin
