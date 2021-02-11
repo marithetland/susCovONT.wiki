@@ -17,5 +17,9 @@ This assumes the following
 #######Ideally, basecalling should be performed as sequencing is performed. Add option to skip basecalling if it has been done (or add option to add and set default to have been performed)
 
 
+##NOTE you must be online (internet) because nextflow downloads the primer schemes. Will add option in the future to use local
+
+
+
 ## Use fast5_pass folder and not fast5_fail
 # Note about fast5_skip
