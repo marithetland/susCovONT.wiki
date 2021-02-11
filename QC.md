@@ -7,4 +7,6 @@ For a genome to pass the QC, it must:
 * There must be a stretch of more than 10Kb of sequence without N 
 * As a general rule we do not sequence genomes >30Ct
 
+If your genomes have passed QC, they should be ready for downstream analyses (e.g. lineage assignment, phylogeny) and uploading to [GISAID](https://www.gisaid.org/).
+
 You can change these parameters as you wish in the file: qc.py (which is adapted from ncov2019-artic-nf/blob/master/bin/qc.py)
