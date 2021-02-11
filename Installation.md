@@ -1,6 +1,7 @@
 #  Installations
 
 ## Artic
+Install the latest release of artic using [conda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/linux.html):
 ```
 conda create -n artic
 conda activate artic
@@ -13,7 +14,9 @@ cd ~/Programs
 git clone https://github.com/connor-lab/ncov2019-artic-nf
 sed -i.bak 's/artic=1.1.3/artic=1.2.1/g' ncov2019-artic-nf/environments/nanopore/environment.yml
 ```
-First time you run the nextflow the necessary conda env will be created, and then you can re-use that environment when you run nextflow instead of creating a new environment every time, by passing the parameter `--cache /path/to/conda`
+
+First time you run the nextflow the necessary conda env will be created, and then you can re-use that environment when you run nextflow instead of creating a new environment every time, by passing the parameter `--cache /path/to/conda` 
+#TODO:Specify place.
 
 
 ## Pangolin
@@ -30,6 +33,10 @@ python setup.py install
 
 ## Nextclade
 Nextclade can be used online: https://clades.nextstrain.org/ or on the CLI:
+
+YOU CAN USE DOCKER OR NMP. Here using docker:
+
+How to install docker and set it without sudo necessary (subpage for this and conda?)
 
 ### Docker
 Docker is needed to install nextclade. Instructions for installing Docker are here:
