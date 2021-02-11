@@ -4,14 +4,15 @@ If for some reason the pipeline is not working or you want to run any of the ste
 
 The code and text from steps 1-3 are from https://artic.network/ncov-2019/ncov2019-bioinformatics-sop.html
 
-Assuming your fast5 reads are in a directory 001_raw_fast5:
+Assuming your fast5 reads are in a directory which includes the folder fast5_pass:
 
 1. Basecalling
 ```
-guppy_basecaller -c dna_r9.4.1_450bps_hac.cfg -i 001_raw_fast5 -s 002_basecalled -x auto -r
+guppy_basecaller -c dna_r9.4.1_450bps_hac.cfg -i fast5_pass -s 002_basecalled -x auto -r
 ```
 
 2. Demultiplexing
+Make sure to specify the correct barcodes, in the example below is for 1-24.
 
 ```
 guppy_barcoder --require_barcodes_both_ends -i 002_basecalled -s 003_demultiplexed --arrangements_files "barcode_arrs_nb12.cfg barcode_arrs_nb24.cfg"
