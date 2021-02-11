@@ -63,3 +63,11 @@ Updating nf pipeline
 Updating pangolin
 
 Updating nextclade (This is done each time the pipeline is done)
+
+
+# Installing conda and docker (on Linux systems)
+
+##Conda
+[conda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/linux.html)
+
+##Docker
