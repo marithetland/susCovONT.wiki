@@ -64,6 +64,8 @@ Updating pangolin
 
 Updating nextclade (This is done each time the pipeline is done)
 
+#Guppy or MinKNOW software
+
 
 # Installing conda and docker (on Linux systems)
 
