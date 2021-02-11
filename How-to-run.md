@@ -12,3 +12,6 @@ This assumes the following
 * Desired artic guppyplex and artic minion parameters and CPU have been edited in the Nextflow conf files
 * The conda environment for Nextflow is placed at: XX
 * You have installed the conda environment for artic v1.2.1 (or the latest release when you are reading this)
+
+
+#######Ideally, basecalling should be performed as sequencing is performed. Add option to skip basecalling if it has been done (or add option to add and set default to have been performed)
