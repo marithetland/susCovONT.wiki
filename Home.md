@@ -1,20 +1,21 @@
 # covid-genomics
 
-NOTE THIS IS CURRENTLY BEING DEVELOPED PLEASE DO NOT USE.
+This pipeline takes as input Sars-CoV-2 ONT sequencing data and outputs consensus.fasta files along with assigned lineage ([pangolin](https://cov-lineages.org/pangolin.html) and [nextclade](https://clades.nextstrain.org/)), mutations and QC. It uses scripts and pipelines from the [Artic network's nCoV-2019 novel coronavirus bioinformatics protocol] (https://artic.network/ncov-2019/ncov2019-bioinformatics-sop.html).
 
-Wrapper to basecall and demultiplex Sars-CoV-2 samples from ONT sequencing runs, then running the artic pipeline and finally assigning lineage with pangloin. 
+Takes as input a directory containing fast5_pass with/without fastq_pass directories + a file to link sample names and barcodes.
 
-This wrapper script is intended for the use at the AMR lab at Stavanger University Hospital. It performs basecalling and demultiplexing of fast5 files from a nanopore sequencing run. It takes as input the fast5-folder from your sequencing run and will output a consensus.fasta sequence which you can use for further analyses (e.g. phylogeny, pangolin, etc.).
-
-At the bottom of this README file you will find the commands for each step of the script if you want to run the analyses outside the pipeline.
-
+Please see the wiki for how to:
 ## Table of Contents
-[Details](#Details)
-[Computer requirements](#Requirements)  
-[Input files](#Input)  
-[Example Usage](#Basic-usage)  
-[Usage](#Usage)  
-[Output](#Output)
+* [What does the pipeline do?](https://github.com/marithetland/covid-genomics/wiki/What-does-it-do%3F)
+* [Install this program and its dependencies](https://github.com/marithetland/covid-genomics/wiki/Installation)
+* [How to run the pipeline and required inputs](https://github.com/marithetland/covid-genomics/wiki/How-to-run)
+* [The QC parameters used and how to change these](https://github.com/marithetland/covid-genomics/wiki/QC)
+* [Example ouput report and explanation](https://github.com/marithetland/covid-genomics/wiki/Output)
 
-## Details
-This script takes an ONT sequencing run, with or without barcodes, and performs basecalling and demultiplexing using the parameters described in https://artic.network/ncov-2019/ncov2019-bioinformatics-sop.html. It then runs the ARTIC pipeline via Nextflow (https://github.com/connor-lab/ncov2019-artic-nf) to produce consensus.fasta files for your Sars-CoV-2 genomes to be used in downstream analysis, such as pangolin lineage assignment or for upload to the GISAID database.
+Additionally, you might be interested in:
+* Effectively copy files from GridION/MinIT to analysis computer
+* [How to run each command manually](https://github.com/marithetland/covid-genomics/wiki/Manual-run)
+
+Please note that this script is intended for the use at the AMR lab at Stavanger University Hospital, you may need to change it for it to work in your environment.
+
+Many thanks to the Artic network team, pangolin and nextclade developers for developing the protocols and pipelines used for this!
