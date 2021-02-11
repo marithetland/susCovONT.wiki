@@ -1,3 +1,5 @@
+This page tells you how to install and update the tools used in the pipeline. Please also note certain assumptions are made (see below).
+
 #  Installation
 
 ## Artic
@@ -73,6 +75,12 @@ pangolin --update
 Updating nextclade (This is done each time the pipeline is done)
 
 #Guppy or MinKNOW software
+
+# Assumptions 
+
+* Location of ncov dir
+* Changed config files
+* Specify CPU properly
 
 
 # Installing conda and docker (on Linux systems)
