@@ -1,4 +1,4 @@
-#  Installations
+#  Installation
 
 ## Artic
 Install the latest release of artic using [conda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/linux.html):
@@ -53,3 +53,13 @@ docker run -it --rm -u 1001 --volume="{PWD}:/seq" neherlab/nextclade nextclade -
 If you want to run RAMPART on the GridION, download Docker and then rampart:
 <Add instructions for download + running>
 
+#  Update
+You should regularly check for updates of the artic tool 
+
+Updating artic
+
+Updating nf pipeline
+
+Updating pangolin
+
+Updating nextclade (This is done each time the pipeline is done)
