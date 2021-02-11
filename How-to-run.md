@@ -15,3 +15,7 @@ This assumes the following
 
 
 #######Ideally, basecalling should be performed as sequencing is performed. Add option to skip basecalling if it has been done (or add option to add and set default to have been performed)
+
+
+## Use fast5_pass folder and not fast5_fail
+# Note about fast5_skip
