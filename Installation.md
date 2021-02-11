@@ -61,6 +61,10 @@ Updating artic
 Updating nf pipeline
 
 Updating pangolin
+```
+conda activate pangolin
+pangolin --update
+```
 
 Updating nextclade (This is done each time the pipeline is done)
 
