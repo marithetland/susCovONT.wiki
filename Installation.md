@@ -30,6 +30,10 @@ Now you can run the pipeline which has the cache `--cache ~/Programs/conda_for_c
 
 The file ~/Programs/ncov2019-artic-nf/conf/resources.config is by default set to 4 threads (cpus = 4). If you have more CPU then you should increase this number to get faster results.
 
+Offline mode: To run in offline mode, i.e. without downloading primer schemes each time, clone the repository and give its path in the config file (./scripts/config.cfg):
+```
+git clone https://github.com/artic-network/primer-schemes.git
+```
 
 
 ## Pangolin
