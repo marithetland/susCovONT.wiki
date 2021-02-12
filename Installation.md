@@ -20,8 +20,15 @@ sed -i.bak 's/artic=1.1.3/artic=1.2.1/g' ncov2019-artic-nf/environments/nanopore
 First time you run the nextflow the necessary conda env will be created, and then you can re-use that environment when you run nextflow instead of creating a new environment every time, by passing the parameter `--cache /path/to/conda` 
 #TODO:Specify place.
 
-Edit the file ./conf/base.config: Set nanopolish = false to nanopolish = true
-The file resources.config is set to 4 threads (cpus = 4). This can be changed.
+On our machines, we have created a directory and ran the nextflow pipeline (with very little data or stop it when it has created the conda environment:
+```
+~/Programs/conda_for_covid/
+<nextflow command>
+#Remove anything in the directory which is NOT the "work" folder
+```
+Now you can run the pipeline which has the cache `--cache ~/Programs/conda_for_covid/` specified. You can edit this in the file if you want.
+
+The file ~/Programs/ncov2019-artic-nf/conf/resources.config is by default set to 4 threads (cpus = 4). If you have more CPU then you should increase this number to get faster results.
 
 
 
