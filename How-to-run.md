@@ -1,3 +1,15 @@
+```
+python ~/Programs/git/covid-genomics/SARSCoV2_pipeline.py -i . -s sample_names.csv
+```
+* Input folder is folder which contains fast5_pass and fastq_pass folders.
+* Format for sample_names.csv:
+```
+barcode,sample_name
+NB01,NK
+NB02,E1234567_P1
+NB02,V2345678_P1
+```
+
 * Perform ONT sequencing on the GridION (basecall with both ends + HAC)
 * Transfer the fast5_pass and fastq_pass directories to Linux (command below)
 * (Run guppy_barcoder)
