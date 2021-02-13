@@ -1,35 +1,8 @@
-##Nextflow
+**This pipeline runs artic guppyplex and the artic minion pipeline using nanopolish.**
 
-The nextflow pipeline of artic minion comes with these parameters (https://github.com/connor-lab/ncov2019-artic-nf/blob/master/conf/nanopore.config)
-
-    // Minimum read length for artic guppyplex
-    min_length = 400
-
-    // Maximum read length for artic guppyplex
-    max_length = 700
-
-    // Set to an integer to enable normalising in artic minion
-    // IF SET TO false THIS WILL USE artic minion DEFAULT (100)
-    normalise = 500
-
-    // Use bwa not minimap2? Specify in the command using "--bwa"
-    bwa = false
-    
-    // Output cram instead of bam files
-    outCram = false
-
-    // Ignore barcodes having fewer than this number of reads in total
-    minReadsPerBarcode = 100
-
-    // After articGuppyPlex filter out samples with fewer than this number of reads
-    minReadsArticGuppyPlex = 10
-
-    // Typing frequency threshold to call aa consequences of variant.
-    csqAfThreshold = 0.75
-
-    // Minimum coverage depth to call aa consequences of variant.
-    csqDpThreshold = 20
-
-
-* No isolates with >30 Ct will be sequenced
-* At least 90% of bases must have a confident basecall, where a confident basecall = >=20X reads.
+* For artic guppyplex, `--min-length 400 --max-length 700` are used (as default in the artic nextflow pipeline)
+* For artic minion, normalising is enabled with value `--normalise 500` (default: `--normalise 100`)
+  + We found that `500` produces better consensus sequences than `100` and does not add an unreasonable amount of running time
+  + FHI also use `--normalise 500` 
+* You can specify the version of artic that you want to use in the `scripts/config.cfg` file, otherwise the most recent release of artic will be used when installing
+* Otherwise parameters are default as stated in the https://github.com/connor-lab/ncov2019-artic-nf/blob/master/conf/*.config files
