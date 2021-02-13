@@ -65,3 +65,8 @@ conda activate pangolin
 pangolin ./005_/consensus_file.fasta --outfile ./006_pangolin_lineage/lineage_report.csv
 conda deactivate pangolin
 ```
+
+# Nextclade
+```
+docker run -it --rm -u 1001 --volume="{PWD}:/seq" neherlab/nextclade nextclade --input-fasta '/seq/sequences.fasta' --output-json '/seq/results.json'
+```
