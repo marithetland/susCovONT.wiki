@@ -59,14 +59,16 @@ nextflow run ~/Programs/ncov2019-artic-nf -profile conda --nanopolish --prefix n
 
 When you are happy with your consensus.fasta file, you can run it through pangloin for lineage-assignment:
 
-
 ```
 conda activate pangolin
+pangolin --update
 pangolin ./005_/consensus_file.fasta --outfile ./006_pangolin_lineage/lineage_report.csv
 conda deactivate pangolin
 ```
 
 # Nextclade
+https://hub.docker.com/r/neherlab/nextclade
 ```
+docker pull neherlab/nextclade:latest
 docker run -it --rm -u 1001 --volume="{PWD}:/seq" neherlab/nextclade nextclade --input-fasta '/seq/sequences.fasta' --output-json '/seq/results.json'
 ```
