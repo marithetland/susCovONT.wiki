@@ -54,3 +54,29 @@ The following directories are created:
 * 002_basecalled - contains the basecalled FAST5 files (in FASTQ format)
 * 003_demultiplexed - contains the demultiplexed FASTQ files (separated to barcodes)
 * 004_artic-nextflow - contains the output of the artic + nextflow pipeline. See https://github.com/connor-lab/ncov2019-artic-nf and https://artic.network/ncov-2019/ncov2019-bioinformatics-sop.html for more information.
+
+
+
+
+#
+* Perform ONT sequencing on the GridION (basecall with both ends + HAC)
+* Transfer the fast5_pass and fastq_pass directories to Linux (command below)
+* (Run guppy_barcoder)
+* Run pipeline (see inputs below)
+
+Inputs for pipeline
+* Path to directory with fast5_pass (and fastq_pass)
+* Comma-separated list (CSV file) of barcode,samplename
+
+This assumes the following
+* Nextflow is placed at
+* Desired artic guppyplex and artic minion parameters and CPU have been edited in the Nextflow conf files
+* The conda environment for Nextflow is placed at: XX
+* You have installed the conda environment for artic v1.2.1 (or the latest release when you are reading this)
+
+#######Ideally, basecalling should be performed as sequencing is performed. Add option to skip basecalling if it has been done (or add option to add and set default to have been performed)
+
+##NOTE you must be online (internet) because nextflow downloads the primer schemes. Will add option in the future to use local
+
+## Use fast5_pass folder and not fast5_fail
+# Note about fast5_skip
